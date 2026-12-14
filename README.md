@@ -5,7 +5,6 @@ I'm Jack Sampiere, a machine learning researcher interested in representation le
 ### A bit about myself
 - 🔭 I specialize in biosignal ML, with recent work on EEG-based sleep algorithms and biomarker discovery.
 - 🧠 I'm interested in learning generalizable, interpretable, and outcome-aware representations of multimodal sequential data that remain useful under partial observability, domain shift, and limited labeled data.
-- 📫 How to reach me: jack.sampiere@gmail.com
 
 **Languages:** Python (PyTorch, TensorFlow, NumPy, SciPy, scikit-learn, pandas, Matplotlib), Julia, R, SQL <br>
 **Software/Tools:** Git/GitHub, Docker, CI/CD, AWS, MLOps, object-oriented programming, test-driven development <br>
