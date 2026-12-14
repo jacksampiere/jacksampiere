@@ -1,28 +1,23 @@
-### Greetings! 👋
+### Hey, I'm Jack 👋
 
-I'm Jack Sampiere, a machine learning researcher interested in representation learning for biomedical data, including neural signals, physiological time series, and biological sequences.
+I'm an ML researcher interested in building models that leverage multimodal data to make sense of biological systems. More generally, I’m curious about how AI systems can help scientists ask new questions, and I like building things to understand how they work. This is where I share side projects.
 
-### A bit about myself
-- 🔭 I specialize in biosignal ML, with recent work on EEG-based sleep algorithms and biomarker discovery.
-- 🧠 I'm interested in learning generalizable, interpretable, and outcome-aware representations of multimodal sequential data that remain useful under partial observability, domain shift, and limited labeled data.
-
-**Languages:** Python (PyTorch, TensorFlow, NumPy, SciPy, scikit-learn, pandas, Matplotlib), Julia, R, SQL <br>
-**Software/Tools:** Git/GitHub, Docker, CI/CD, AWS, MLOps, object-oriented programming, test-driven development <br>
+Outside of work, I’m usually happiest on a bike or in the ocean. 🚴 🌊
 
 ---
 
 ### Selected repositories
 
-- **[agents-sandbox](https://github.com/jacksampiere/agents-sandbox)**
+- **[agents-sandbox](https://github.com/jacksampiere/agents-sandbox)**: small agentic engineering projects.
+  - **eeg-embedding-explorer**: Streamlit dashboard for poking at embeddings from pretrained EEG foundation models (CBraMod, LaBraM, BENDR) on Sleep-EDF. It shows PCA next to UMAP so clusters don't fool you.
+  - **ml-experiment-explorer**: reads a folder of ML runs, pulls out config diffs and convergence/overfitting signals, and has an LLM write up what to try next.
+  - **[phd-scout](https://github.com/jacksampiere/phd-scout)**: scheduled agent that scrapes academic job boards, scores new listings against my interests with an LLM, and emails me a daily digest.
+  - **simple-tool-use**: the Anthropic tool-use loop written from scratch, to see how the pieces fit together.
 
-  Experimental repository exploring agentic workflows for tool-using machine learning systems, with an emphasis on structured reasoning, constrained action spaces, and research-oriented automation.
+- **[BioLENS](https://github.com/jacksampiere/biolens)**: a theoretical paper with a small reference implementation. If outcomes are ordered (healthy → mild → severe), a useful model's embeddings arguably should be too. BioLENS fits a smooth path through embedding space to check that, and sketches a pretraining loss that encourages it. Examples use EEG; experiments run on synthetic data.
 
-Additional public repositories include projects oriented around technical foundations and selected coursework in machine learning, statistics, optimization, and time series.
+- **[protein-embeddings](https://github.com/jacksampiere/protein-embeddings)**: few-shot fitness prediction on ProteinGym with ESM-2 features. Pits Ridge, LightGBM, and TabDPT against each other as labeled data shrinks. Short version: ~128 variants gets you most of the way.
 
-- **[BioLENS](https://github.com/jacksampiere/biolens)** (independent research manuscript + reference implementation)
+---
 
-  Framework for interpreting foundation model embeddings in ordered-outcome biomedical settings. BioLENS models latent structure as a smooth outcome–embedding trajectory, evaluates whether the resulting representations satisfy domain-informed characteristics, and derives a constraint-aware learning objective that encourages outcome-aligned latent structure during self-supervised pretraining.
-
-- **[protein-embeddings](https://github.com/jacksampiere/protein-embeddings)**
-
-  Few-shot protein fitness prediction using ESM-2-derived features on the ProteinGym benchmark. Compares Ridge regression, LightGBM, and tabular in-context learning across k-shot regimes to study how many labeled variants are needed for reliable fitness prediction.
+<sub>[Google Scholar](scholar.google.com/citations?user=gtUX3uEAAAAJ) · [LinkedIn](https://www.linkedin.com/in/jack-sampiere/)</sub>
