@@ -13,6 +13,12 @@ I'm Jack Sampiere, a machine learning researcher interested in representation le
 
 ### Selected repositories
 
+- **[agents-sandbox](https://github.com/jacksampiere/agents-sandbox)**
+
+  Experimental repository exploring agentic workflows for tool-using machine learning systems, with an emphasis on structured reasoning, constrained action spaces, and research-oriented automation.
+
+Additional public repositories include projects oriented around technical foundations and selected coursework in machine learning, statistics, optimization, and time series.
+
 - **[BioLENS](https://github.com/jacksampiere/biolens)** (independent research manuscript + reference implementation)
 
   Framework for interpreting foundation model embeddings in ordered-outcome biomedical settings. BioLENS models latent structure as a smooth outcome–embedding trajectory, evaluates whether the resulting representations satisfy domain-informed characteristics, and derives a constraint-aware learning objective that encourages outcome-aligned latent structure during self-supervised pretraining.
@@ -20,9 +26,3 @@ I'm Jack Sampiere, a machine learning researcher interested in representation le
 - **[protein-embeddings](https://github.com/jacksampiere/protein-embeddings)**
 
   Few-shot protein fitness prediction using ESM-2-derived features on the ProteinGym benchmark. Compares Ridge regression, LightGBM, and tabular in-context learning across k-shot regimes to study how many labeled variants are needed for reliable fitness prediction.
-
-- **[agents-sandbox](https://github.com/jacksampiere/agents-sandbox)**
-
-  Experimental repository exploring agentic workflows for tool-using machine learning systems, with an emphasis on structured reasoning, constrained action spaces, and research-oriented automation.
-
-Additional public repositories include projects oriented around technical foundations and selected coursework in machine learning, statistics, optimization, and time series.
