@@ -9,7 +9,8 @@ Outside of work, I’m usually happiest on a bike or in the ocean. 🚴 🌊
 ### Selected repositories
 
 - **[agents-sandbox](https://github.com/jacksampiere/agents-sandbox)**: small agentic engineering projects.
-  - **eeg-embedding-explorer**: Streamlit dashboard for poking at embeddings from pretrained EEG foundation models (CBraMod, LaBraM, BENDR) on Sleep-EDF. It shows PCA next to UMAP so clusters don't fool you.
+  - **eeg-embedding-explorer**: Streamlit dashboard for poking at embeddings from pretrained EEG foundation models (CBraMod, LaBraM, BENDR) on Sleep-EDF.
+  - **eeg-research-agent**: sandboxed LLM agents run their own EEG experiments on Sleep-EDF to find a masked drug signature under electrode shifts—and test whether LaBraM/CBraMod embeddings actually help them beat spectral features on unseen subjects.
   - **ml-experiment-explorer**: reads a folder of ML runs, pulls out config diffs and convergence/overfitting signals, and has an LLM write up what to try next.
   - **[phd-scout](https://github.com/jacksampiere/phd-scout)**: scheduled agent that scrapes academic job boards, scores new listings against my interests with an LLM, and emails me a daily digest.
   - **simple-tool-use**: the Anthropic tool-use loop written from scratch, to see how the pieces fit together.
