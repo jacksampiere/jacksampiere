@@ -8,6 +8,8 @@ Outside of work, I’m usually happiest on a bike or in the ocean. 🚴 🌊
 
 ### Selected repositories
 
+- **[autolab](https://github.com/jacksampiere/autolab)**: an exploration of autonomous scientific discovery. Public archives hold decades of observations, collected to answer only a fraction of the questions they might be able to. Can AI agents find the patterns we've overlooked and come up with new hypotheses?
+
 - **[agents-sandbox](https://github.com/jacksampiere/agents-sandbox)**: small agentic engineering projects.
   - **eeg-embedding-explorer**: Streamlit dashboard for poking at embeddings from pretrained EEG foundation models (CBraMod, LaBraM, BENDR) on Sleep-EDF.
   - **eeg-research-agent**: sandboxed LLM agents run their own EEG experiments on Sleep-EDF to find a masked drug signature under electrode shifts—and test whether LaBraM/CBraMod embeddings actually help them beat spectral features on unseen subjects.
